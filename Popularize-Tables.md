@@ -10,7 +10,28 @@ create table people1990 as select * from people where dob_year=1990
 
 ### Python
 
-https://dev.mysql.com/doc/connector-python/en/connector-python-examples.html
+1. https://dev.mysql.com/doc/connector-python/en/connector-python-examples.html
+
+   Save results into a local CSV file and upload it to Hive.  Doesn't seems scalable.
+
+1. https://stackoverflow.com/a/26777130
+
+   1. Load the data in a relational database like mysql.
+   1. Import data from relational database to HDFS using Apache Sqoop.
+   1. Create a Hive table as parquet format
+   1. Load the data from HDFS to Hive table.
+
+## SparkSQL
+
+### SQL
+
+https://docs.databricks.com/spark/latest/spark-sql/language-manual/insert.html
+
+Similar to Hive
+
+### Python
+
+
 
 ## MySQL
 
