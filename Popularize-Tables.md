@@ -8,7 +8,7 @@ https://stackoverflow.com/questions/18049444/hive-select-into
 create table people1990 as select * from people where dob_year=1990 
 ```
 
-## MysQL
+## MySQL
 
 https://dev.mysql.com/doc/refman/8.0/en/ansi-diff-select-into-table.html
 
