@@ -1,5 +1,3 @@
-# Popularize Tables
-
 ## Hive
 
 https://stackoverflow.com/questions/18049444/hive-select-into
