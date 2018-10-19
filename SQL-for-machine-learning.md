@@ -25,15 +25,15 @@ This generates a table `my_first_model`, which encode
 Given this model, we can infer the salary for any other group of people.  For example, the execution of the following statement
 
 ```sql
-SELECT id, age, gender
+SELECT id, age, sex
 FROM   another_company_employee_info
 INFER  my_first_model
-COLUMN age, gender
+COLUMN age, vocab(sex, ["Female", "Male"])
 LABEL  expected_salary
 INTO   a_new_table
 ```
 
 should generate a new table `a_new_table` with fields:
 
-1. id, age, gender from SELECT, and
+1. id, age, sex from SELECT, and
 1. expected_salary from LABEL
