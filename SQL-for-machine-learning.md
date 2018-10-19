@@ -22,6 +22,10 @@ This generates a table `my_first_model`, which encode
 1. columns: clipped age, gender, and the cross of clipped age and gender
 1. the label: salary
 
+We see that we need both SELECT to specify the fields to retrieve and COLUMN for fields-to-feature mapping.
+
+------
+
 Given this model, we can infer the salary for any other group of people.  For example, the execution of the following statement
 
 ```sql
@@ -37,3 +41,5 @@ should generate a new table `a_new_table` with fields:
 
 1. id, age, sex from SELECT, and
 1. expected_salary from LABEL
+
+Again, we need COLUMN in addition to SELECT to map different field names, and even field values, to the features acceptable by the model.
