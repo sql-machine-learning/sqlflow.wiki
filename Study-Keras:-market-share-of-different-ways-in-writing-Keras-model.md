@@ -1,7 +1,9 @@
 ## Functional API
 
 Resnet: https://github.com/raghakot/keras-resnet#L231
+
 BERT in Keras: https://towardsdatascience.com/bert-in-keras-with-tensorflow-hub-76bcbc9417b
+
 Training with tf.keras: https://medium.com/tensorflow/training-and-serving-ml-models-with-tf-keras-fd975cc0fa27
 
 ## Subclassing keras.model
