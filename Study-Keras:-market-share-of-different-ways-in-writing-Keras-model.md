@@ -6,6 +6,7 @@ Training with tf.keras: https://medium.com/tensorflow/training-and-serving-ml-mo
 
 ## Subclassing keras.model
 TF 2.0: 
+
 https://www.tensorflow.org/alpha/guide/keras/custom_layers_and_models
 https://www.tensorflow.org/guide/keras
 (官方建议：在启用 Eager Execution 时，模型子类化特别有用，因为可以命令式地编写前向传播。
