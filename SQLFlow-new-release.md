@@ -11,7 +11,7 @@ TODO(8.28～9.27)
 
 任务 | 负责人 | 状态 | DDL
 -- | -- | -- | -- 
-AntXGBoost 对接 hive 权限配置 | @yanxu | - | 8.28
+AntXGBoost 对接 hive 权限配置 | @luewei | - | 8.28
 hive 使用文档 | @yanxu | - | 
 antxgboost 在 DiDi 验证全流程 | @luewei
 tensorflow 在 DiDi 验证全流程 | 
