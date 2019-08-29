@@ -12,10 +12,10 @@ TODO(8.28～9.27)
 任务 | 负责人 | 状态 | DDL
 -- | -- | -- | -- 
 AntXGBoost 对接 hive 权限配置 | @luewei | - | 8.28
-hive 使用文档 | @yanxu | - | 
-antxgboost 使用文档 
-antxgboost 在 DiDi 验证全流程 | @luewei
-tensorflow 在 DiDi 验证全流程 | 
+SQLFlow on Hive tutorial | @yanxu | - | 
+AntXGBoost Tutorial | @luewei - | 
+XGBoost model 在 DiDi 验证全流程 | @luewei
+Tensorflow model 在 DiDi 验证全流程 | 
 SHAP codegen |  |
 SHAP example | |
 SHAP tutorial | |
