@@ -14,8 +14,7 @@ TODO(8.28～9.27)
 AntXGBoost 对接 hive 权限配置 | @luewei | TESTING, PR: https://github.com/sql-machine-learning/sqlflow/pull/729 | 8.28
 SQLFlow on Hive tutorial | @yanxu | - | 
 AntXGBoost Tutorial | @luewei  | 
-XGBoost model 在 DiDi 验证全流程 | @luewei
-Tensorflow model 在 DiDi 验证全流程 | 
+Tensorflow & XGBoost 模型训练/预测 在 DiDi 验证全流程 <br> 1. 基于公开数据集Iris <br> 2. 基于私有数据集 | @chenxiang | DataSource=Hive, ModelDir为本地目录的 DNN 模型验证已经通过 | 9.04
 SHAP codegen |  |
 SHAP example | |
 SHAP tutorial | |
