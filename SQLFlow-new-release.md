@@ -19,6 +19,8 @@ SHAP codegen |  |
 SHAP example | |
 SHAP tutorial | |
 Clustering 设计文档 | @wenjing| https://github.com/sql-machine-learning/sqlflow/pull/737
+Clustering Codegen | @chenxiang | - |
+Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | - |
 SQLFlow 用户文档重新梳理 |  | - | 
 SQLFlow Playground on Aliyun | | | 
 
