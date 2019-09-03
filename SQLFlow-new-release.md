@@ -21,7 +21,7 @@ Tensorflow & XGBoost 模型训练/预测 在 DiDi 验证全流程 <br> 1. 基于
 SHAP codegen |  |
 SHAP tutorial | |
 Clustering 设计文档 | @wenjing| DONE, https://github.com/sql-machine-learning/sqlflow/pull/737 | 9.3
-Clustering codegen | @chenxiang | - | https://github.com/sql-machine-learning/sqlflow/issues/768
+Clustering codegen | @chenxiang | https://github.com/sql-machine-learning/sqlflow/issues/768
 Clustering SQLFlow models
 Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | - |
 Clustering Tutorial | - | 
