@@ -27,7 +27,7 @@ Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | - |
 Clustering Tutorial | - | 
 SQLFlow 用户文档重新梳理 |  | - | 
 SQLFlow Playground on Aliyun | | | 
-xgboost train codegen  | @yanxu | | 9.4
+xgboost train codegen  | @yanxu | https://github.com/sql-machine-learning/sqlflow/issues/749 | 9.4
 xgboost pred codegen | | | 
 
 
