@@ -6,6 +6,7 @@ Hive平台对接 | @YanXu @WeiChuan @ChenXiang
 AntXGBoost | @LueWei @WenJing 
 模型可解释性(SHAP) | @WeiChuan @YangYang
 Clustering Model | @Wenjing @Chenxiang @YanXu
+XGboost | @YanXu @Wuyi
 
 
 TODO(8.28～9.27)
