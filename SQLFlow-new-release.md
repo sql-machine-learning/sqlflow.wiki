@@ -15,7 +15,7 @@ TODO(8.28～9.27)
 AntXGBoost 对接 hive 权限配置 | @luewei | DONE, PR: https://github.com/sql-machine-learning/sqlflow/pull/729 | 8.28
 SQLFlow on Hive tutorial | @yanxu | - | 
 [bug] HiveDBWriter mismatch hive table schema | @yanxu | DONE, https://github.com/sql-machine-learning/sqlflow/issues/756 | 9.2
-[bug] select prediction result table of antxgboost failed | | https://github.com/sql-machine-learning/sqlflow/issues/770
+[bug] select prediction result table of antxgboost failed | | DONE, https://github.com/sql-machine-learning/sqlflow/issues/770 | 9.5
 AntXGBoost Tutorial | @luewei  | 
 Tensorflow & XGBoost 模型训练/预测 在 DiDi 验证全流程 <br> 1. 基于公开数据集Iris <br> 2. 基于私有数据集 | @chenxiang | DataSource=Hive, ModelDir为本地目录的 DNN 模型验证已经通过 <br> DataSource=Hive, ModelDir为本地目录的 XGBoost 模型验证通过90%, prediction写入Hive时存在问题. 记入[Issue-755](https://github.com/sql-machine-learning/sqlflow/issues/755) | 09.04
 SHAP codegen | @weiguoz | reviewing [PR:762](https://github.com/sql-machine-learning/sqlflow/pull/762) |
@@ -27,8 +27,9 @@ Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | - |
 Clustering Tutorial | - | 
 SQLFlow 用户文档重新梳理 |  | - | 
 SQLFlow Playground on Aliyun | | | 
-xgboost train codegen  | @yanxu | https://github.com/sql-machine-learning/sqlflow/issues/749 | 9.4
+xgboost train codegen  | @yanxu | DONE,https://github.com/sql-machine-learning/sqlflow/issues/749 | 9.4
 xgboost pred codegen | | | 
+verify with SHAP | @yanxu | | 9.6
 
 
 
