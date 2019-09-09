@@ -29,8 +29,8 @@ Clustering Tutorial | - |
 SQLFlow 用户文档重新梳理 |  | - | 
 SQLFlow Playground on Aliyun | | | 
 xgboost train codegen  | @yanxu | DONE,https://github.com/sql-machine-learning/sqlflow/issues/749 | 9.4
-xgboost pred codegen | | | 
-verify with SHAP | @yanxu | | 9.6
+xgboost pred codegen | @wuyi |DONE, https://github.com/sql-machine-learning/sqlflow/pull/789| 9.6
+verify with SHAP | @yanxu |DONE, https://github.com/sql-machine-learning/sqlflow/pull/790| 9.6
 
 
 
