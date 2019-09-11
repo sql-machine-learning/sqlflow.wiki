@@ -15,7 +15,7 @@ TODO(8.28～9.27)
 -- | -- | -- | -- 
 AntXGBoost 对接 hive 权限配置 | @luewei | DONE, PR: https://github.com/sql-machine-learning/sqlflow/pull/729 | 8.28
 SQLFlow on Hive tutorial | @yanxu | - | 
-dmlc/xgboost tutorial |  
+dmlc/xgboost tutorial |  @yanxu 
 [bug] HiveDBWriter mismatch hive table schema | @yanxu | DONE, https://github.com/sql-machine-learning/sqlflow/issues/756 | 9.2
 [bug] select prediction result table of antxgboost failed | @yanxu | DONE, https://github.com/sql-machine-learning/sqlflow/issues/770 | 9.5
 AntXGBoost Tutorial | @luewei  | DONE, https://github.com/sql-machine-learning/sqlflow/pull/772
