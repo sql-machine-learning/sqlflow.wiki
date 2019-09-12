@@ -15,6 +15,7 @@ TODO(8.28～9.27)
 -- | -- | -- | -- 
 AntXGBoost 对接 hive 权限配置 | @luewei | DONE, PR: https://github.com/sql-machine-learning/sqlflow/pull/729 | 8.28
 SQLFlow on Hive tutorial | |  | 
+Tensorflow tutorial | @yangyang
 dmlc/xgboost tutorial |  @yanxu 
 Analyze Tutorial | @weichuan | 
 优化文档目录结构 | @wuyi |
