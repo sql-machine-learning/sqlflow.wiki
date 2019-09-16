@@ -14,7 +14,7 @@ TODO(8.28～9.27)
 任务 | 负责人 | 状态 | DDL
 -- | -- | -- | -- 
 AntXGBoost 对接 hive 权限配置 | @luewei | DONE, PR: https://github.com/sql-machine-learning/sqlflow/pull/729 | 8.28
-SQLFlow on Hive tutorial | |  | 
+SQLFlow on Hive tutorial | @yanxu |  | 
 Tensorflow tutorial | @yangyang
 dmlc/xgboost tutorial |  @yanxu 
 Analyze Tutorial | @weichuan | [WIP](https://github.com/sql-machine-learning/sqlflow/pull/801) |
