@@ -28,7 +28,7 @@ Clustering 设计文档 | @wenjing| DONE, [PR: 737](https://github.com/sql-machi
 Clustering codegen | @chenxiang | [issue: 768](https://github.com/sql-machine-learning/sqlflow/issues/768)
 Clustering SQLFlow models | @chenxiang | 
 Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | - |
-Clustering Tutorial | - | 
+Clustering Tutorial | @wenjing | | 
 SQLFlow 用户文档重新梳理 |  | - | 
 SQLFlow Playground on Aliyun | | | 
 Prepare the public dataset for DiDi case | @Jeremy | | 9.13
