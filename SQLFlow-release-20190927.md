@@ -9,22 +9,22 @@ Clustering Model | @Wenjing @Chenxiang @YanXu
 XGboost | @YanXu @Wuyi
 
 ## TODO
-任务 | 负责人 | 状态 | DDL
--- | -- | -- | -- 
-SQLFlow on Hive tutorial | @yanxu |  | 
-Tensorflow tutorial | @yangyang
-dmlc/xgboost tutorial |  @yanxu 
-Analyze Tutorial | @weichuan | WIP, [PR: 801](https://github.com/sql-machine-learning/sqlflow/pull/801) |
-优化文档目录结构 | @wuyi | WIP, [PR: 821](https://github.com/sql-machine-learning/sqlflow/pull/821) |
-Tensorflow & XGBoost 模型训练/预测 在 DiDi 验证全流程 <br> 1. 基于公开数据集Iris <br> 2. 基于私有数据集 | @chenxiang | DataSource=Hive, ModelDir为本地目录的 DNN 模型验证已经通过 <br> DataSource=Hive, ModelDir为本地目录的 XGBoost 模型验证通过90%, prediction写入Hive时存在问题. [issue-755](https://github.com/sql-machine-learning/sqlflow/issues/755) | 09.04
-Clustering codegen | @chenxiang | [issue: 768](https://github.com/sql-machine-learning/sqlflow/issues/768) | 09.18 |
-Clustering SQLFlow models | @chenxiang | 
-Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | |
-Clustering Tutorial | @wenjing | | 09.18 | 
-SQLFlow 用户文档重新梳理 |  | | 
-SQLFlow Playground on Aliyun | | | 
-Prepare the public dataset for DiDi case | @Jeremy | | 9.13
-A Docker image with the public dataset and DiDi demo | @wenjing | |
+类型 | 任务 | 负责人 | 状态 | DDL
+-- | -- | -- | -- | -- 
+DOC | SQLFlow on Hive tutorial | @yanxu |  | 
+DOC|Tensorflow tutorial | @yangyang
+DOC |dmlc/xgboost tutorial |  @yanxu 
+DOC |Analyze Tutorial | @weichuan | WIP, [PR: 801](https://github.com/sql-machine-learning/sqlflow/pull/801) |
+DOC |优化文档目录结构 | @wuyi | WIP, [PR: 821](https://github.com/sql-machine-learning/sqlflow/pull/821) |
+DOC |Clustering Tutorial | @wenjing | | 09.18 | 
+DOC |SQLFlow 用户文档重新梳理 |  | | 
+DEV | Tensorflow & XGBoost 模型训练/预测 在 DiDi 验证全流程 <br> 1. 基于公开数据集Iris <br> 2. 基于私有数据集 | @chenxiang | DataSource=Hive, ModelDir为本地目录的 DNN 模型验证已经通过 <br> DataSource=Hive, ModelDir为本地目录的 XGBoost 模型验证通过90%, prediction写入Hive时存在问题. [issue-755](https://github.com/sql-machine-learning/sqlflow/issues/755) | 09.04
+DEV | Clustering codegen | @chenxiang | [issue: 768](https://github.com/sql-machine-learning/sqlflow/issues/768) | 09.18 |
+DEV | Clustering SQLFlow models | @chenxiang | 
+DEV | Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | |
+DEV | SQLFlow Playground on Aliyun | | | 
+Release | Prepare the public dataset for DiDi case | @Jeremy | | 9.13
+Release | A Docker image with the public dataset and DiDi demo | @wenjing | |
 
 ## Done
 任务 | 负责人 | 状态 | DDL
@@ -34,7 +34,7 @@ AntXGBoost 对接 hive 权限配置 | @luewei | DONE, [PR: 729](https://github.c
 [bug] select prediction result table of antxgboost failed | @yanxu | DONE, https://github.com/sql-machine-learning/sqlflow/issues/770 | 9.5
 AntXGBoost Tutorial | @luewei  | DONE, [PR: 772](https://github.com/sql-machine-learning/sqlflow/pull/772)
 SHAP codegen | @weiguoz | DONE, [PR: 798](https://github.com/sql-machine-learning/sqlflow/pull/798) |
-Clustering 设计文档 | @wenjing| DONE, [PR: 737](https://github.com/sql-machine-learning/sqlflow/pull/737) | 9.3
+Design clustering | @wenjing| DONE, [PR: 737](https://github.com/sql-machine-learning/sqlflow/pull/737) | 9.3
 xgboost train codegen  | @yanxu | DONE, [issue: 749](https://github.com/sql-machine-learning/sqlflow/issues/749) | 9.4
 xgboost pred codegen | @wuyi |DONE, [PR: 789](https://github.com/sql-machine-learning/sqlflow/pull/789) | 9.6
 verify with SHAP | @yanxu |DONE, [PR: 790](https://github.com/sql-machine-learning/sqlflow/pull/790) | 9.6
