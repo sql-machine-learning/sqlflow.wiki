@@ -25,7 +25,7 @@ XGboost | @YanXu @Wuyi
 | DEV | Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | | |
 | DEV | SQLFlow Playground on Aliyun | | | |
 | Release | Prepare the public dataset for DiDi case | @Jeremy | | 9.13 |
-| Release | A Docker image with the public dataset and DiDi demo | @wenjing | | |
+| Release | A Docker image with the public dataset and DiDi demo | @wenjing | |9.20 |
 | Release | create a tag | | branch: [release-0.1](https://github.com/sql-machine-learning/sqlflow/tree/release-0.1) | |
 | Release | show demo | | | |
 
