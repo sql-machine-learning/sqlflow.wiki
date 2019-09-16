@@ -19,7 +19,7 @@ XGboost | @YanXu @Wuyi
 | DOC | 优化文档目录结构 | @wuyi | WIP, [PR: 821](https://github.com/sql-machine-learning/sqlflow/pull/821) | |
 | DOC | SQLFlow 用户文档重新梳理 | | | |
 | DOC | update home page: [sqlflow.org](http://sqlflow.org) | @weichuan | | |
-| DOC | write a blog on [medium](https://medium.com) about this release | | | |
+| DOC | write a blog on [medium](https://medium.com) about this release | @wangyi | | |
 | DEV | Tensorflow & XGBoost 模型训练/预测 在 DiDi 验证全流程 <br> 1. 基于公开数据集Iris <br> 2. 基于私有数据集 | @chenxiang | DataSource=Hive, ModelDir为本地目录的 DNN 模型验证已经通过 <br> DataSource=Hive, ModelDir为本地目录的 XGBoost 模型验证通过90%, prediction写入Hive时存在问题. [issue-755](https://github.com/sql-machine-learning/sqlflow/issues/755) | 09.04 |
 | DEV | Clustering codegen | @chenxiang | [issue: 768](https://github.com/sql-machine-learning/sqlflow/issues/768) | 09.18 |
 | DEV | Clustering SQLFlow models | @chenxiang | | |
@@ -27,7 +27,7 @@ XGboost | @YanXu @Wuyi
 | DEV | SQLFlow Playground on Aliyun | | | |
 | Release | Prepare the public dataset for DiDi case | @Jeremy | | 9.13 |
 | Release | A Docker image with the public dataset and DiDi demo | @wenjing | |9.20 |
-| Release | create a tag | | branch: [release-0.1](https://github.com/sql-machine-learning/sqlflow/tree/release-0.1) | |
+| Release | create a tag | @wuyi | branch: [release-0.1](https://github.com/sql-machine-learning/sqlflow/tree/release-0.1) | |
 | Release | show demo | | | |
 
 ## Done
