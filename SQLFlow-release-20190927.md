@@ -13,7 +13,7 @@ XGboost | @YanXu @Wuyi
 | -- | -- | -- | -- | -- |
 | DOC | SQLFlow on Hive tutorial | @yanxu | | | 
 | DOC | Tensorflow tutorial | @yangyang | | |
-| DOC | dmlc/xgboost tutorial | @yanxu |Review, [PR: 820](https://github.com/sql-machine-learning/sqlflow/pull/820) | |
+| DOC | dmlc/xgboost tutorial | @yanxu |Review, [PR: 820](https://github.com/sql-machine-learning/sqlflow/pull/820) | 9.16 |
 | DOC | Analyze Tutorial | @weichuan | WIP, [PR: 801](https://github.com/sql-machine-learning/sqlflow/pull/801) | 09.16 |
 | DOC | Clustering Tutorial | @wenjing | | 09.18 | 
 | DOC | 优化文档目录结构 | @wuyi | WIP, [PR: 821](https://github.com/sql-machine-learning/sqlflow/pull/821) | |
