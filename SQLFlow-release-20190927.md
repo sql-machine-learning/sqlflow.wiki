@@ -17,7 +17,7 @@ XGboost | @YanXu @Wuyi
 | DOC | Analyze Tutorial | @weichuan | WIP, [PR: 801](https://github.com/sql-machine-learning/sqlflow/pull/801) | 09.16 |
 | DOC | Clustering Tutorial | @wenjing | | 09.18 | 
 | DOC | 优化文档目录结构 | @wuyi | WIP, [PR: 821](https://github.com/sql-machine-learning/sqlflow/pull/821) | |
-| DOC | SQLFlow 用户文档重新梳理 | @yanxu | Discussion(https://github.com/sql-machine-learning/sql-machine-learning.github.io/issues/63#issuecomment-531766460) | |
+| DOC | SQLFlow 用户文档重新梳理 | @yanxu | [Discussion](https://github.com/sql-machine-learning/sql-machine-learning.github.io/issues/63#issuecomment-531766460) | |
 | DOC | update home page: [sqlflow.org](http://sqlflow.org) | @weichuan | | |
 | DOC | write a blog on [medium](https://medium.com) about this release | @wangyi | | |
 | DEV | Tensorflow & XGBoost 模型训练/预测 在 DiDi 验证全流程 <br> 1. 基于公开数据集Iris <br> 2. 基于私有数据集 | @chenxiang | DataSource=Hive, ModelDir为本地目录的 DNN 模型验证已经通过 <br> DataSource=Hive, ModelDir为本地目录的 XGBoost 模型验证通过90%, prediction写入Hive时存在问题. [issue-755](https://github.com/sql-machine-learning/sqlflow/issues/755) | 09.04 |
