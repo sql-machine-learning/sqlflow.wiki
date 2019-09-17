@@ -12,8 +12,7 @@ XGboost | @YanXu @Wuyi
 | 类型 | 任务 | 负责人 | 状态 | DDL |
 | -- | -- | -- | -- | -- |
 | DOC | Add Predict and Analyze in UserGuide | | | | 
-| DOC | Quick Start(can use installation.md)
-| DOC | Update home page of sqlflow.org | | | | 
+| DOC | Quick Start(can use installation.md) | | | | 
 | DOC | Credit Card Fraud Detection (DNN Classifier) | | | | 
 | DOC | run SQLFlow with MaxCompute | @yanxu | | | 
 | DOC | run SQLFlow with Hive via HiveServer2 | @yanxu | | | 
