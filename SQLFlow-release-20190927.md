@@ -11,11 +11,11 @@ XGboost | @YanXu @Wuyi
 ## TODO
 | 类型 | 任务 | 负责人 | 状态 | DDL |
 | -- | -- | -- | -- | -- |
-| DOC | Add Predict and Analyze in UserGuide | | | | 
-| DOC | Quick Start(can use installation.md) | | | | 
-| DOC | Credit Card Fraud Detection (DNN Classifier) | | | | 
-| DOC | run SQLFlow with MaxCompute | | | | 
-| DOC | run SQLFlow with Hive via HiveServer2 | @yanxu | | | 
+| DOC | Add Predict and Analyze in UserGuide | | [issue: #826](https://github.com/sql-machine-learning/sqlflow/issues/826) | | 
+| DOC | Quick Start(can use installation.md) | | [issue: #832](https://github.com/sql-machine-learning/sqlflow/issues/832)| | 
+| DOC | Credit Card Fraud Detection (DNN Classifier) | |[issue: #833](https://github.com/sql-machine-learning/sqlflow/issues/833) | | 
+| DOC | run SQLFlow with MaxCompute | |[issue: #834](https://github.com/sql-machine-learning/sqlflow/issues/834) | | 
+| DOC | run SQLFlow with Hive via HiveServer2 | @yanxu | [issue: #835](https://github.com/sql-machine-learning/sqlflow/issues/835)| | 
 | DOC | dmlc/xgboost tutorial | @yanxu |DONE, [PR: 820](https://github.com/sql-machine-learning/sqlflow/pull/820) | 9.16 |
 | DOC | Analyze Tutorial | @weichuan | WIP, [PR: 801](https://github.com/sql-machine-learning/sqlflow/pull/801) | 09.16 |
 | DOC | Clustering Tutorial | @wenjing | | 09.18 | 
