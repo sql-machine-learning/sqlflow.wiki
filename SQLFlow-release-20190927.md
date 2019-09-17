@@ -11,6 +11,7 @@ XGboost | @YanXu @Wuyi
 ## TODO
 | 类型 | 任务 | 负责人 | 状态 | DDL |
 | -- | -- | -- | -- | -- |
+| DOC | run SQLFlow on AliYun | | | | 
 | DOC | Add Predict and Analyze in UserGuide | | [issue: #826](https://github.com/sql-machine-learning/sqlflow/issues/826) | | 
 | DOC | Quick Start(can use installation.md) | | [issue: #832](https://github.com/sql-machine-learning/sqlflow/issues/832)| | 
 | DOC | Credit Card Fraud Detection (DNN Classifier) | |[issue: #833](https://github.com/sql-machine-learning/sqlflow/issues/833) | | 
