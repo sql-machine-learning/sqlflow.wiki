@@ -14,9 +14,8 @@ XGboost | @YanXu @Wuyi
 | DOC | Add Predict and Analyze in UserGuide | | | | 
 | DOC | Quick Start(can use installation.md) | | | | 
 | DOC | Credit Card Fraud Detection (DNN Classifier) | | | | 
-| DOC | run SQLFlow with MaxCompute | @yanxu | | | 
+| DOC | run SQLFlow with MaxCompute | | | | 
 | DOC | run SQLFlow with Hive via HiveServer2 | @yanxu | | | 
-| DOC | Tensorflow tutorial | @yangyang | | |
 | DOC | dmlc/xgboost tutorial | @yanxu |DONE, [PR: 820](https://github.com/sql-machine-learning/sqlflow/pull/820) | 9.16 |
 | DOC | Analyze Tutorial | @weichuan | WIP, [PR: 801](https://github.com/sql-machine-learning/sqlflow/pull/801) | 09.16 |
 | DOC | Clustering Tutorial | @wenjing | | 09.18 | 
