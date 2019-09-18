@@ -13,8 +13,8 @@ XGboost | @YanXu @Wuyi
 | -- | -- | -- | -- | -- |
 | DOC | run SQLFlow on AliYun | | [issue: #836](https://github.com/sql-machine-learning/sqlflow/issues/836)| | 
 | DOC | Add Predict and Analyze in UserGuide | | [issue: #826](https://github.com/sql-machine-learning/sqlflow/issues/826) | | 
-| DOC | Quick Start(can use installation.md) | | [issue: #832](https://github.com/sql-machine-learning/sqlflow/issues/832)| | 
-| DOC | Credit Card Fraud Detection (DNN Classifier) | |[issue: #833](https://github.com/sql-machine-learning/sqlflow/issues/833) | | 
+| DOC | Quick Start(can use installation.md) | @wuyi | [issue: #832](https://github.com/sql-machine-learning/sqlflow/issues/832)| | 
+| DOC | Credit Card Fraud Detection (DNN Classifier) | @wuyi |[issue: #833](https://github.com/sql-machine-learning/sqlflow/issues/833) | | 
 | DOC | run SQLFlow with MaxCompute | |[issue: #834](https://github.com/sql-machine-learning/sqlflow/issues/834) | | 
 | DOC | run SQLFlow with Hive via HiveServer2 | @yanxu | [issue: #835](https://github.com/sql-machine-learning/sqlflow/issues/835)| | 
 | DOC | dmlc/xgboost tutorial | @yanxu |DONE, [PR: 820](https://github.com/sql-machine-learning/sqlflow/pull/820) | 9.16 |
