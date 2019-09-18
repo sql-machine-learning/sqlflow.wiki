@@ -16,10 +16,9 @@ XGboost | @YanXu @Wuyi
 | DOC | Install SQLFlow using Docker | | [issue: #849](https://github.com/sql-machine-learning/sqlflow/issues/849)
 | DOC | Quick Start(can use installation.md) | @wuyi | [issue: #832](https://github.com/sql-machine-learning/sqlflow/issues/832)| | 
 | DOC | Credit Card Fraud Detection (DNN Classifier) | @wuyi |[issue: #833](https://github.com/sql-machine-learning/sqlflow/issues/833) | | 
-| DOC | run SQLFlow with MaxCompute | |[issue: #834](https://github.com/sql-machine-learning/sqlflow/issues/834) | | 
+| DOC | run SQLFlow with MaxCompute | @weichuan |[issue: #834](https://github.com/sql-machine-learning/sqlflow/issues/834) | | 
 | DOC | run SQLFlow with Hive via HiveServer2 | @yanxu | [issue: #835](https://github.com/sql-machine-learning/sqlflow/issues/835)| | 
 | DOC | dmlc/xgboost tutorial | @yanxu |DONE, [PR: 820](https://github.com/sql-machine-learning/sqlflow/pull/820) | 9.16 |
-| DOC | Analyze Tutorial | @weichuan | WIP, [PR: 801](https://github.com/sql-machine-learning/sqlflow/pull/801) | 09.16 |
 | DOC | Clustering Tutorial | @wenjing | | 09.18 | 
 | DOC | 优化文档目录结构 | @wuyi | WIP, [PR: 821](https://github.com/sql-machine-learning/sqlflow/pull/821) | |
 | DOC | SQLFlow 用户文档重新梳理 | @yanxu | [Discussion](https://github.com/sql-machine-learning/sql-machine-learning.github.io/issues/63#issuecomment-531766460) | |
@@ -38,12 +37,12 @@ XGboost | @YanXu @Wuyi
 ## Done
 | 任务 | 负责人 | 状态 |
 | -- | -- | -- |
-| AntXGBoost 对接 hive 权限配置 | @luewei | DONE, [PR: 729](https://github.com/sql-machine-learning/sqlflow/pull/729) |
-| [bug] HiveDBWriter mismatch hive table schema | @yanxu | DONE, [PR: 756](https://github.com/sql-machine-learning/sqlflow/issues/756) |
-| [bug] select prediction result table of antxgboost failed | @yanxu | DONE, https://github.com/sql-machine-learning/sqlflow/issues/770 |
-| AntXGBoost Tutorial | @luewei  | DONE, [PR: 772](https://github.com/sql-machine-learning/sqlflow/pull/772) |
-| SHAP codegen | @weiguoz | DONE, [PR: 798](https://github.com/sql-machine-learning/sqlflow/pull/798) |
-| Design clustering | @wenjing| DONE, [PR: 737](https://github.com/sql-machine-learning/sqlflow/pull/737) |
-| xgboost train codegen  | @yanxu | DONE, [issue: 749](https://github.com/sql-machine-learning/sqlflow/issues/749) |
-| xgboost pred codegen | @wuyi |DONE, [PR: 789](https://github.com/sql-machine-learning/sqlflow/pull/789) |
-| verify with SHAP | @yanxu |DONE, [PR: 790](https://github.com/sql-machine-learning/sqlflow/pull/790) |
+| AntXGBoost 对接 hive 权限配置 | @luewei | [PR: 729](https://github.com/sql-machine-learning/sqlflow/pull/729) |
+| [bug] HiveDBWriter mismatch hive table schema | @yanxu | [PR: 756](https://github.com/sql-machine-learning/sqlflow/issues/756) |
+| [bug] select prediction result table of antxgboost failed | @yanxu | https://github.com/sql-machine-learning/sqlflow/issues/770 |
+| AntXGBoost Tutorial | @luewei  | [PR: 772](https://github.com/sql-machine-learning/sqlflow/pull/772) |
+| SHAP codegen & Tutorial | @weiguoz | [PR: 798](https://github.com/sql-machine-learning/sqlflow/pull/798), [PR: 801](https://github.com/sql-machine-learning/sqlflow/pull/801) |
+| Design clustering | @wenjing| [PR: 737](https://github.com/sql-machine-learning/sqlflow/pull/737) |
+| xgboost train codegen  | @yanxu | [issue: 749](https://github.com/sql-machine-learning/sqlflow/issues/749) |
+| xgboost pred codegen | @wuyi | [PR: 789](https://github.com/sql-machine-learning/sqlflow/pull/789) |
+| verify with SHAP | @yanxu | [PR: 790](https://github.com/sql-machine-learning/sqlflow/pull/790) |
