@@ -27,8 +27,8 @@ XGboost | @YanXu @Wuyi
 | DEV | Tensorflow & XGBoost 模型训练/预测 在 DiDi 验证全流程 <br> 1. 基于公开数据集Iris <br> 2. 基于私有数据集 | @chenxiang | DataSource=Hive, ModelDir为本地目录的 DNN 模型验证已经通过 <br> DataSource=Hive, ModelDir为本地目录的 XGBoost 模型验证通过.  | 09.18 |
 | DEV | Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | | |
 | DEV | SQLFlow Playground on Aliyun | | | |
-| Release | Prepare the public dataset for DiDi case | @Jeremy | | 9.13 |
-| Release | A Docker image with the public dataset and DiDi demo | @wenjing | |9.20 |
+| DEV | Pick the public dataset for DiDi case | @Jeremy | DONE | 9.13 |
+| DEV | A Docker image with the public dataset and DiDi demo | @wenjing |[issue: 853](https://github.com/sql-machine-learning/sqlflow/issues/853) |9.20 |
 | Release | create a tag | @wuyi | branch: [release-0.1](https://github.com/sql-machine-learning/sqlflow/tree/release-0.1) | |
 | Release | show demo | @weichuan @yongfeng | | |
 
