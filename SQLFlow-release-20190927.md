@@ -14,10 +14,10 @@ XGboost | @YanXu @Wuyi
 | DOC | ~~run SQLFlow on AliYun~~ | | [issue: #836](https://github.com/sql-machine-learning/sqlflow/issues/836)| | 
 | DOC | Add Predict and Analyze in UserGuide | | [issue: #826](https://github.com/sql-machine-learning/sqlflow/issues/826) | | 
 | DOC | Install SQLFlow using Docker | | [issue: #849](https://github.com/sql-machine-learning/sqlflow/issues/849)
-| DOC | Quick Start(can use installation.md) | @wuyi | [issue: #832](https://github.com/sql-machine-learning/sqlflow/issues/832)| | 
-| DOC | Credit Card Fraud Detection (DNN Classifier) | @wuyi |[issue: #833](https://github.com/sql-machine-learning/sqlflow/issues/833) | | 
+| DOC | Quick Start(can use installation.md) | @wuyi | DONE, [issue: #832](https://github.com/sql-machine-learning/sqlflow/issues/832)| | 
+| DOC | Credit Card Fraud Detection (DNN Classifier) | @wuyi |REVIEW, [issue: #833](https://github.com/sql-machine-learning/sqlflow/issues/833) | | 
 | DOC | run SQLFlow with MaxCompute | @weichuan |[issue: #834](https://github.com/sql-machine-learning/sqlflow/issues/834) | | 
-| DOC | run SQLFlow with Hive via HiveServer2 | @yanxu | [issue: #835](https://github.com/sql-machine-learning/sqlflow/issues/835)| | 
+| DOC | run SQLFlow with Hive via HiveServer2 | @yanxu | REVIEW, [issue: #835](https://github.com/sql-machine-learning/sqlflow/issues/835)| | 
 | DOC | dmlc/xgboost tutorial | @yanxu |DONE, [PR: 820](https://github.com/sql-machine-learning/sqlflow/pull/820) | 9.16 |
 | DOC | Clustering Tutorial | @wenjing | | 09.18 | 
 | DOC | 优化文档目录结构 | @wuyi | WIP, [PR: 821](https://github.com/sql-machine-learning/sqlflow/pull/821) | |
