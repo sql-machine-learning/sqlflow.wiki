@@ -32,7 +32,7 @@ XGboost | @YanXu @Wuyi
 | Release | Prepare the public dataset for DiDi case | @Jeremy | | 9.13 |
 | Release | A Docker image with the public dataset and DiDi demo | @wenjing | |9.20 |
 | Release | create a tag | @wuyi | branch: [release-0.1](https://github.com/sql-machine-learning/sqlflow/tree/release-0.1) | |
-| Release | show demo | | | |
+| Release | show demo | @weichuan @yongfeng | | |
 
 ## Done
 | 任务 | 负责人 | 状态 |
