@@ -25,8 +25,6 @@ XGboost | @YanXu @Wuyi
 | DOC | update home page: [sqlflow.org](http://sqlflow.org) | @weichuan | | |
 | DOC | write a blog on [medium](https://medium.com) about this release | @wangyi | | |
 | DEV | Tensorflow & XGBoost 模型训练/预测 在 DiDi 验证全流程 <br> 1. 基于公开数据集Iris <br> 2. 基于私有数据集 | @chenxiang | DataSource=Hive, ModelDir为本地目录的 DNN 模型验证已经通过 <br> DataSource=Hive, ModelDir为本地目录的 XGBoost 模型验证通过.  | 09.18 |
-| DEV | Clustering codegen | @chenxiang | [issue: 768](https://github.com/sql-machine-learning/sqlflow/issues/768) | 09.18 |
-| DEV | Clustering SQLFlow models | @chenxiang | [PR: 16](https://github.com/sql-machine-learning/models/pull/16) | 09.18 |
 | DEV | Clustering 模型训练/预测 在 Didi 验证全流程  | @chenxiang | | |
 | DEV | SQLFlow Playground on Aliyun | | | |
 | Release | Prepare the public dataset for DiDi case | @Jeremy | | 9.13 |
@@ -46,3 +44,4 @@ XGboost | @YanXu @Wuyi
 | xgboost train codegen  | @yanxu | [issue: 749](https://github.com/sql-machine-learning/sqlflow/issues/749) |
 | xgboost pred codegen | @wuyi | [PR: 789](https://github.com/sql-machine-learning/sqlflow/pull/789) |
 | verify with SHAP | @yanxu | [PR: 790](https://github.com/sql-machine-learning/sqlflow/pull/790) |
+| Clustering SQLFlow models | @chenxiang | [PR: 16](https://github.com/sql-machine-learning/models/pull/16) |
