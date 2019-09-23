@@ -19,7 +19,7 @@ XGboost | @YanXu @Wuyi
 | DOC | run SQLFlow with MaxCompute | @weichuan |[issue: #834](https://github.com/sql-machine-learning/sqlflow/issues/834) | | 
 | DOC | run SQLFlow with Hive via HiveServer2 | @yanxu | DONE, [issue: #835](https://github.com/sql-machine-learning/sqlflow/issues/835)| | 
 | DOC | dmlc/xgboost tutorial | @yanxu |DONE, [PR: 820](https://github.com/sql-machine-learning/sqlflow/pull/820) | 9.16 |
-| DOC | Clustering Tutorial | @wenjing | | 09.18 | 
+| DOC | Clustering Tutorial | @wenjing |编写cluster模型的tutorial| 09.23 | 
 | DOC | 优化文档目录结构 | @wuyi | WIP, [PR: 821](https://github.com/sql-machine-learning/sqlflow/pull/821) | |
 | DOC | SQLFlow 用户文档重新梳理 | @yanxu | [Discussion](https://github.com/sql-machine-learning/sql-machine-learning.github.io/issues/63#issuecomment-531766460) | |
 | DOC | update home page: [sqlflow.org](http://sqlflow.org) | @weichuan | | |
