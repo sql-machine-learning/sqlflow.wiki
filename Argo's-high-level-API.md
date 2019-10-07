@@ -1,18 +1,9 @@
-# Argo Workflow Templates by Example
-
-## Welcome!
-
-Argo is an open source project that provides container-native workflows for Kubernetes. Each step in an Argo workflow is defined as a container.
-
-Argo is implemented as a Kubernetes CRD (Custom Resource Definition). As a result, Argo workflows can be managed using `kubectl` and natively integrates with other Kubernetes services such as volumes, secrets, and RBAC. The new Argo software is light-weight and installs in under a minute, and provides complete workflow features including parameter substitution, artifacts, fixtures, loops and recursive workflows.
-
-Many of the Argo examples used in this walkthrough are available at https://github.com/argoproj/argo/tree/master/examples. If you like this project, please give us a star!
+We try to describe each example in https://github.com/argoproj/argo/blob/master/examples/README.md using the imaginary API.
 
 For a complete description of the Argo workflow spec, please refer to https://github.com/argoproj/argo/blob/master/pkg/apis/workflow/v1alpha1/workflow_types.go
 
 ## Table of Contents
 
-- [Argo CLI](#argo-cli)
 - [Hello World!](#hello-world)
 - [Parameters](#parameters)
 - [Steps](#steps)
@@ -36,64 +27,9 @@ For a complete description of the Argo workflow spec, please refer to https://gi
 - [Custom Template Variable Reference](#custom-template-variable-reference)
 - [Continuous Integration Example](#continuous-integration-example)
 
-## Argo CLI
-
-In case you want to follow along with this walkthrough, here's a quick overview of the most useful argo command line interface (CLI) commands.
-
-[Install Argo here](https://github.com/argoproj/argo/blob/master/demo.md)
-
-```sh
-argo submit hello-world.yaml    # submit a workflow spec to Kubernetes
-argo list                       # list current workflows
-argo get hello-world-xxx        # get info about a specific workflow
-argo logs -w hello-world-xxx    # get logs from all steps in a workflow
-argo logs hello-world-xxx-yyy   # get logs from a specific step in a workflow
-argo delete hello-world-xxx     # delete workflow
-```
-
-You can also run workflow specs directly using `kubectl` but the Argo CLI provides syntax checking, nicer output, and requires less typing.
-
-```sh
-kubectl create -f hello-world.yaml
-kubectl get wf
-kubectl get wf hello-world-xxx
-kubectl get po --selector=workflows.argoproj.io/workflow=hello-world-xxx --show-all  # similar to argo
-kubectl logs hello-world-xxx-yyy -c main
-kubectl delete wf hello-world-xxx
-```
 
 ## Hello World!
 
-Let's start by creating a very simple workflow template to echo "hello world" using the docker/whalesay container image from DockerHub.
-
-<img src="whalesay.png" width="600">
-
-You can run this directly from your shell with a simple docker command:
-
-```sh
-bash% docker run docker/whalesay cowsay "hello world"
- _____________
-< hello world >
- -------------
-    \
-     \
-      \
-                    ##        .
-              ## ## ##       ==
-           ## ## ## ##      ===
-       /""""""""""""""""___/ ===
-  ~~~ {~~ ~~~~ ~~~ ~~~~ ~~ ~ /  ===- ~~~
-       \______ o          __/
-        \    \        __/
-          \____\______/
-
-
-Hello from Docker!
-This message shows that your installation appears to be working correctly.
-```
-
-Below, we run the same container on a Kubernetes cluster using an Argo workflow template.
-Be sure to read the comments as they provide useful explanations.
 
 ```yaml
 apiVersion: argoproj.io/v1alpha1
@@ -114,7 +50,15 @@ spec:
           cpu: 100m
 ```
 
-Argo adds a new `kind` of Kubernetes spec called a `Workflow`. The above spec contains a single `template` called `whalesay` which runs the `docker/whalesay` container and invokes `cowsay "hello world"`. The `whalesay` template is the `entrypoint` for the spec. The entrypoint specifies the initial template that should be invoked when the workflow spec is executed by Kubernetes. Being able to specify the entrypoint is more useful when there is more than one template defined in the Kubernetes workflow spec. :-)
+as
+
+```python
+# In Python module hello-world.py:
+def whalesay():
+    pyargo.run_docker(image="docker/whalesay", command=["cowsay"], args=["hello world"],
+                      memory="32Mi", cpu="100m")
+whalesay()
+```
 
 ## Parameters
 
