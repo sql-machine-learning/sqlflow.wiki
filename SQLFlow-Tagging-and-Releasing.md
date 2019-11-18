@@ -9,7 +9,7 @@ I propose to increase the SQLFlow version every **one or two months** before we 
 
 1. Make sure the develop branch has passed the CI.
 1. Make sure the code coverage is acceptable.
-1. Fork a new releasing branch named `release-0.x`.
-1. If there are bugs to fix for this release, merge the bug fix pull requests to develop and then cherry-pick the commit into release branch.
+1. Create a new releasing branch named `release-0.x`.
+1. If there are bugs to fix for this release, merge the bug fix pull requests to develop and then cherry-pick the commit into the release branch.
 1. Once all bugs are fixed, push a tag named `v0.x.x` to the current release branch.
 1. If there are more bugs to fix, repeat steps 4 and 5.
