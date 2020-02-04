@@ -22,7 +22,7 @@ There are two stages with latent topic modeling:
 
 1. Crawl GitHub comments into a table `cr.comments`.
 
-    | document ID | author | date | comment | project |
+    | (document) ID | author | date | comment | project |
     |----|--------|------|---------|---------|
     | af7x002 | wangkuiyi | 2019-02-10 | Please add the copyright header to newly added files | SQLFlow |
 
@@ -31,19 +31,22 @@ There are two stages with latent topic modeling:
 1. Users can find major contributors to certain projects.
 
    ```sql
-   SELECT author, COUNT(author) > 1000 FROM cr.comments WHERE project = "tensorflow";
+   SELECT author, COUNT(author) > 1000 FROM cr.comments 
+   WHERE project = "tensorflow";
    ```
 
 1. Users can check out comments by such authors, who are supposed to be good players in the open-source field.
 
    ```sql
-   SELECT comment FROM cr.comments WHERE author in SELECT COUNT(author) > 1000 FROM cr.comments;
+   SELECT comment FROM cr.comments 
+   WHERE author in SELECT COUNT(author) > 1000 FROM cr.comments;
    ```
 
 1. Simiarly, users can check out comments by rarely contributed authors, who are supposed to be less good players.
 
    ```sql
-   SELECT comment FROM cr.comments WHERE author in SELECT COUNT(author) < 3 FROM cr.comments;
+   SELECT comment FROM cr.comments 
+   WHERE author in SELECT COUNT(author) < 3 FROM cr.comments;
    ```
 
 1. Then, we can train a model using comments from "good" authors and another model from "bad" authors.
@@ -58,14 +61,16 @@ There are two stages with latent topic modeling:
 1. We can then do predict/inference with some documents, which could be the set used to train the model, or another set of different (number of) documents.  For example, we can infer the training documents to see what topics each document expresses.
 
    ```sql
-   SELECT comment FROM cr.comments WHERE author="Jeff Dean" AND project="TensorFlow" 
+   SELECT ID, comment FROM cr.comments 
    TO PREDICT cr.jeff_comment_topics
    USING jeff_dean_comment_model;
    ```
 
    The above statement generates a table `cr.jeff_comment_topics` with the following data schema:
 
-   | document ID | topic | weight |
+   | (document) ID | topic | weight |
    |-------------|-------|--------|
    | 97eff063    | 89    | 4      |
    | 97eff063    | 17    | 1      |
+
+1. Given the prediction results, we can see 
