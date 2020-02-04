@@ -22,7 +22,7 @@ There are two stages with latent topic modeling:
 
 1. Crawl GitHub comments into a table `cr.comments`.
 
-    | ID | author | date | comment | project |
+    | document ID | author | date | comment | project |
     |----|--------|------|---------|---------|
     | af7x002 | wangkuiyi | 2019-02-10 | Please add the copyright header to newly added files | SQLFlow |
 
@@ -51,7 +51,7 @@ There are two stages with latent topic modeling:
    ```sql
    SELECT comment FROM cr.comments WHERE author="Jeff Dean" AND project="TensorFlow" 
    TO TRAIN LatentDirichletAllocation 
-   WITH topics=100, word_prior=0.01, topic_prior=0.1, burn_in_iterations=100, accumulate_iterations=50
+   WITH topics=100
    INTO jeff_dean_comments_model;
    ```
 
@@ -65,5 +65,7 @@ There are two stages with latent topic modeling:
 
    The above statement generates a table `cr.jeff_comment_topics` with the following data schema:
 
-   | document ID | 
-   | 
+   | document ID | topic | weight |
+   |-------------|-------|--------|
+   | 97eff063    | 89    | 4      |
+   | 97eff063    | 17    | 1      |
