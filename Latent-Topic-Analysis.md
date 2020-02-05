@@ -73,4 +73,16 @@ There are two stages with latent topic modeling:
    | 97eff063    | 89    | 4      |
    | 97eff063    | 17    | 1      |
 
-1. Given the prediction results, we can see 
+1. Given the prediction results, we can do a lot of things.  For example, if we when to check out the top-N (say, N=4) documents of topic 89, we can write the following query.
+
+   ```sql
+   SELECT ID FROM cr.jeff_comment_topics WHERE topic=89 ORDER BY weight LIMIT 4;
+   ```
+
+   If we want not only the document ID, but its content, we can write a nested join.
+
+   ```sql
+   SELECT author, date, comment FROM cr.jeff_comment_topics JOIN 
+   (SELECT ID FROM cr.jeff_comment_topics WHERE topic=89 ORDER BY weight LIMIT 4) AS B
+   ON B.ID = cr.jeff_commnet_topics.ID;
+   ```
