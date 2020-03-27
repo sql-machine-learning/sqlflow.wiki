@@ -3,7 +3,7 @@
 讨论结论
 
 1. 增加ER图，解释核心概念和相关联系
-<img width="425" alt="802CFE9D-CE6E-489B-96C3-F2F91FEAFB39" src="https://user-images.githubusercontent.com/13348433/77728428-72d07e00-7037-11ea-9a31-6601ab737b64.png">
+   <img width="425" alt="802CFE9D-CE6E-489B-96C3-F2F91FEAFB39" src="https://user-images.githubusercontent.com/13348433/77728428-72d07e00-7037-11ea-9a31-6601ab737b64.png">
 1. 以上ER图中，更新trained model 指向 model definition，关系为1:1，增加user到trained model的关系， account改为user概念
 1. 增加organization的概念
 1. sqlflowserver不绑定model market的地址，由client提交的SQL确定。默认的model market的地址为公开model market（如 models.sqlflow.org/... ），如果指定其他地址则使用指定的地址，如（models.yourcompany.com/...)
