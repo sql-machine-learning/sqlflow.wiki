@@ -10,3 +10,4 @@
 1. 执行SQLFLOW PUBLISH命令发布模型，如果是在类似Dataworks环境，则已经包含用户认证信息，使用用户认证信息发布，如果发布到公网，需要用户输入用户名密码，认证后发布
 1. 每个model definition需要有一个SQL statement的例子，方便使用
 1. sqlflow部署和model market部署解耦合
+1. trained model是否需要单独记录版本号？（用name区别；用name + version区别；用name + tag区别）
