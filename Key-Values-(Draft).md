@@ -11,7 +11,7 @@ We want to reuse these models in production. To do so, we need to preprocess lar
 
 ## SQL v.s. Python
 
-In practice, it often that a model definition takes dozens of lines of Python code, but the end-to-end steps usually take hundreds if not thousands of lines of Python code
+In practice, it is often that a model definition takes dozens of lines of Python code, but the end-to-end steps usually take hundreds if not thousands of lines of Python code
 
 SQLFlow allows users to write the end-to-end pipeline in SQL with a few syntax extensions.  Such a rewrite often reduces the thousands of lines of Python code into a few lines of SQL code.
 
