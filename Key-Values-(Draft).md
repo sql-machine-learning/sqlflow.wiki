@@ -72,7 +72,8 @@ def end_to_end_train_MyClassDefinition(dataset, hyperparameters):
 In SQLFlow, we can write such a long pipeline in SQL with extended syntax in just a few lines
 
 ```
-SELECT * FROM tb1, tb2 WHERE ... TO TRAIN MyModelDefinition WITH hyperparameters INTO trained_model_file;
+SELECT * FROM tb1, tb2 WHERE ... 
+  TO TRAIN MyModelDefinition WITH hyperparameters INTO trained_model_file;
 ```
 
 SQLFlow translates the above single line SQL program into the more complex Python program, with expertise from many ML specialists.  More precisely, SQLFlow outputs a workflow other than a Python program.  Each step of this workflow runs as a Docker container on a Kubernetes cluster.
