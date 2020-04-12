@@ -9,7 +9,7 @@ Scientific research has produced many **model definitions**, in the form of Pyth
 We want to reuse these models in production. To do so, we need to preprocess large training and test datasets, set correct hyperparameters, run distributed training jobs given the model definition and preprocess datasets on computing clusters, and evaluate the trained model parameters using preprocesses test datasets. All these steps are usually called an **end-to-end machine learning pipeline**.
 
 
-## End-to-end Pipelines in SQL Than Python
+## SQL v.s. Python
 
 In practice, it often that a model definition takes dozens of lines of Python code, but the end-to-end steps usually take hundreds if not thousands of lines of Python code
 
