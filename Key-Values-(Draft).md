@@ -1,10 +1,10 @@
 ## SQLFlow: End-to-end Machine Learning in SQL
 
-### Model Definitions in Python from ML Specialists
+### Model Definitions by ML Specialists
 
 Scientific research has produced many **model definitions**, in the form of Python classes calling TensorFlow or PyTorch API, or of a set of XGBoost parameters in a text file.
 
-### End-to-end ML Pipelines Use Model Definitions in Productions
+### End-to-end ML Pipelines by Production Engineers
 
 We want to reuse these models in production. To do so, we need to preprocess large training and test datasets, set correct hyperparameters, run distributed training jobs given the model definition and preprocess datasets on computing clusters, and evaluate the trained model parameters using preprocesses test datasets. All these steps are usually called an **end-to-end machine learning pipeline**.
 
