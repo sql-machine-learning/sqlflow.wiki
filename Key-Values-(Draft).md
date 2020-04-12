@@ -15,7 +15,7 @@ In practice, it is often that a model definition takes dozens of lines of Python
 
 SQLFlow allows users to write the end-to-end pipeline in SQL with a few syntax extensions.  Such a rewrite often reduces the thousands of lines of Python code into a few lines of SQL code.
 
-## A Conceptual Side-by-side Comparison
+### A Conceptual Side-by-side Comparison
 
 Here follow some code snippets to exhibit the value of SQLFlow for developers. Consider we have a model definition in as a Python class written by a machine learning specialist:
 
@@ -28,7 +28,7 @@ class MyModelDefinition:
     return self.layers(inputs)
 ```
 
-### End-to-End Pipeline in Python
+#### End-to-End Pipeline in Python
 
 End-to-end applications of such model definitions often include business intelligence, market analysis, ranking results of search engines, advertising, or recommendation systems. Companies running such applications hire software engineers who write the end-to-end pipeline in  Python, Java, C++, or other languages.
 
@@ -67,7 +67,7 @@ def end_to_end_train_MyClassDefinition(dataset, hyperparameters):
   return trained_model_file
 ```
 
-### End-to-end Pipeline in SQL
+#### End-to-end Pipeline in SQL
 
 In SQLFlow, we can write such a long pipeline in SQL with extended syntax in just a few lines
 
