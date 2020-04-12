@@ -1,4 +1,4 @@
-## SQLFlow: End-to-end Machine Learning in SQL
+## The Challenge
 
 ### Model Definitions by ML Specialists
 
