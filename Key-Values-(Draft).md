@@ -19,7 +19,7 @@ SQLFlow allows users to write the end-to-end pipeline in SQL with a few syntax e
 
 Here follow some code snippets to exhibit the value of SQLFlow for developers. Consider we have a model definition in as a Python class written by a machine learning specialist:
 
-```
+```python
 import pytorch as t
 class MyModelDefinition:
   def __init__(self):
@@ -34,7 +34,7 @@ End-to-end applications of such model definitions often include business intelli
 
 An oversimplified example of an end-to-end pipeline in Python might look like the following.
 
-```
+```python
 def preprocess_data(db, sql_preprocess_stmts):
    mysql.run_sql_stmts(db, sql_preprocess_stmts) # write to a tmp table
   
@@ -71,7 +71,7 @@ def end_to_end_train_MyClassDefinition(dataset, hyperparameters):
 
 In SQLFlow, we can write such a long pipeline in SQL with extended syntax in just a few lines
 
-```
+```sql
 SELECT * FROM tb1, tb2 WHERE ... 
   TO TRAIN MyModelDefinition WITH hyperparameters INTO trained_model_file;
 ```
