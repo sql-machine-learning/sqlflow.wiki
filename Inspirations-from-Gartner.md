@@ -11,3 +11,5 @@ https://www.analyticsinsight.net/top-10-augmented-analytics-companies-in-2019/
 In the above list, there are Tableau and Qlik.
 
 I watched Tableau's demo video https://www.youtube.com/watch?v=jEgVto5QME8, which shows GUI enhancements for augmenting analysis.  The drag-and-drop GUI is very impressive.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jEgVto5QME8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
