@@ -13,3 +13,7 @@ In the above list, there are Tableau and Qlik.
 I watched Tableau's demo video https://www.youtube.com/watch?v=jEgVto5QME8, which shows GUI enhancements for augmenting analysis.  The drag-and-drop GUI is very impressive.
 
 [![](http://img.youtube.com/vi/jEgVto5QME8/0.jpg)](http://www.youtube.com/watch?v=jEgVto5QME8 "")
+
+Qlik's demo video is more impressive.
+
+[![](http://img.youtube.com/vi/RB-O4nAMTAI/0.jpg)](http://www.youtube.com/watch?v=RB-O4nAMTAI "")
