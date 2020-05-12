@@ -11,7 +11,7 @@ sudo apt-get install -y virtualbox
 This installs not exactly the most recent version of VirtualBox. By running the following command, I can check its version.
 
 ```bash
-Virtualbox -h
+virtualbox -h
 ```
 
 ## Install VirtualBox Extension Pack
