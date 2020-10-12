@@ -1,8 +1,10 @@
+## 背景
+
+[SQLFlow](https://github.com/sql-machine-learning/sqlflow) 是一个把 SQL 程序编译成端到端机器学习workflow的编译器。SQLFlow 扩展了 SQL 语法，使用简练的 SQL 语句即可描述常见的机器学习从数据预处理到模型训练预测等各个环节的任务。为了确保 SQLFlow 可以稳定高速的持续开发迭代，就需要一个稳定高效的 CI 环境。SQLFlow 在早期开发阶段一直使用 [Travis CI](https://travis-ci.com/) 作为 CI 系统，每个 Github Pull Request 的每个 commit 都会触发 CI 的执行。但随着项目逐步发展，功能完善，支持更多的DB系统，更多的机器学习框架，更多场景案例的积累，导致使用 travis-ci 的 CI 检查时间很长，如果同时有大量的 Pull Request，会需要等待非常长的时间才能确定 CI 检查的结果是否正确，极大的降低了迭代的效率。
+
 ## 为什么从 travis-ci 迁移到 github actions
 
-[Travis CI](https://travis-ci.com/) 是一个非常流行的免费 CI 系统，非常多的在 github 开源的项目都在使用。它支持大部分主流编程语言的 CI 模版环境，用户使用 github 账号可以直接登录，创建自己的 CI 任务，并使用 travis-ci 免费提供的虚拟机资源运行 CI 任务。
-
-SQLFlow 在早期开发阶段也一直使用 travis-ci。直到现在到了不得不思考我们 CI 系统的效率阶段，在 SQLFlow 不断的支持更多的DB系统，更多的机器学习框架，更多应用场景，更完整的高可用设计的同时，我们目前使用 travis-ci 的的方式，每个 github pull request 会等待过长的时间，不利于项目的快速迭代。速度慢的几个原因包括：
+Travis-ci 是一个非常流行的免费 CI 系统，非常多的在 github 开源的项目都在使用。它支持大部分主流编程语言的 CI 模版环境，用户使用 github 账号可以直接登录，创建自己的 CI 任务，并使用 travis-ci 免费提供的虚拟机资源运行 CI 任务。[Github Actions](https://github.com/features/actions) 是 Github 最新提供的 CI/CD 系统，可以和 Github 项目无缝结合，最近也有不少项目在使用。SQLFlow 考虑切换到使用 Github Actions 的原因包括：
 
 1. Travis-ci 对每个项目都有并发任务数的限制，如果同时有多个 pull request 提交，只能等待前面的 CI 任务执行完，才能开始执行，如果需要有更多的并发执行资源，就需要购买 travis-ci 的 一些 plan，通常会比较昂贵。
 1. Travis-ci 每个 CI 任务都是启动全新的虚拟机，SQLFlow CI 需要能覆盖 SQL 程序编译成 workflow 然后在 Kubernetes 上执行的单测。这样每个任务，都需要先安装一次 minikube，pull Docker image，build Docker image，花去了大量的时间，并且 SQLFlow Docker 镜像体积较大，build和pull都会占用很多时间。
