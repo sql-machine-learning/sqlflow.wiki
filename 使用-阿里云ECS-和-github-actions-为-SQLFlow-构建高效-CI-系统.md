@@ -12,7 +12,7 @@ Travis-ci 是一个非常流行的免费 CI 系统，非常多的在 github 开�
 
 ## SQLFlow 使用 Travis-ci 的 CI 流程简介
 
-我们可以通过 SQLFlow v0.4.0 版本中的 `.travis.yml` 配置文件来了解 SQLFlow 使用 travis-ci 的方式: https://github.com/sql-machine-learning/sqlflow/blob/v0.4.0/.travis.yml。
+我们可以通过 SQLFlow v0.4.0 版本中的 `.travis.yml` 配置文件来了解 SQLFlow 使用 travis-ci 的方式: https://github.com/sql-machine-learning/sqlflow/blob/v0.4.0/.travis.yml 。
 
 CI 任务被分成了多个并行的 "Job" 包括 "mysql", "hive", "maxcompute"等，这里以 "mysql" Job 为例，执行步骤是：
 
