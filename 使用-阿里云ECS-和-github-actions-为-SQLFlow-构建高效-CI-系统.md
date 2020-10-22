@@ -33,9 +33,9 @@ CI 任务被分成了多个并行的 "Job" 包括 "mysql", "hive", "maxcompute"�
 
 完成一台 ECS 的配置之后，我们可以在阿里云控制台中将当前 ECS 保存一个镜像，再启动更多的机器，增加更多的并发 worker。通过镜像启动的新的 worker 只需要简单配置新 worker 的 hostname，`/etc/hosts`即可，注册为新的 Github Actions worker。
 
-完成 ECS 机器的配置之后，我们就可以开始编写 Github Actions的 CI 任务的 workflow 配置文件，参考：https://docs.github.com/en/free-pro-team@latest/actions/quickstart。
+完成 ECS 机器的配置之后，我们就可以开始编写 Github Actions的 CI 任务的 workflow 配置文件，参考：https://docs.github.com/en/free-pro-team@latest/actions/quickstart 。
 
-SQLFlow 目前的配置文件参考：https://github.com/sql-machine-learning/sqlflow/blob/develop/.github/workflows/main.yml。Github Actions 可以定义 CI 任务是一个具有依赖关系的 workflow。我们的 CI 任务有执行单测和发布镜像/二进制两大部分，其中发布镜像步骤要依赖单测的执行成功。
+SQLFlow 目前的配置文件参考：https://github.com/sql-machine-learning/sqlflow/blob/develop/.github/workflows/main.yml 。Github Actions 可以定义 CI 任务是一个具有依赖关系的 workflow。我们的 CI 任务有执行单测和发布镜像/二进制两大部分，其中发布镜像步骤要依赖单测的执行成功。
 
 1. 执行单测，包括 job： `test-mysql`, `test-hive-java`, `test-workflow`。可以看到这些 job 都标记了 `runs-on: [self-hosted, linux]` 表示运行在 "self-hosted" 的机器上，也就是我们自定以的 ECS 的机器。Github Actions 会根据这项配置，在我们注册的 worker 上执行 CI 任务。
 1. 发布镜像，包括 job： `push-images`, `linux-client`, `macos-client`, `windows-client`，分别发布 Docker 镜像以及sqlflow CLI工具的Linux，MacOS 以及 Windows 版本。这些 job 由于不需要执行单测，就直接使用 Github Actions 的公用 worker 执行，所以标记为 `runs-on: ubuntu-latest`。
